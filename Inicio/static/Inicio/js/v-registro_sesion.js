@@ -17,8 +17,6 @@ form.addEventListener("submit", e =>{
         entrar = true;
     }
 
-
-
     if (!regexEmail.test(email.value)) {
         mensajesMostrar += 'El correo electrónico ingresado no es válido. <br>'
         entrar = true
